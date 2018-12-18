@@ -82,47 +82,54 @@ title=''
 type='HTML' 
 version='1'
 ```
-### 
+### FollowByEmail1
 ```
-
+widget id='FollowByEmail1' 
+locked='false' 
+mobile='yes' 
+title='Newsletter' 
+type='FollowByEmail' 
+version='1'
 ```
-### 
+### PopularPosts2
 ```
-
+widget id='PopularPosts2' 
+locked='false' 
+title='Trending' 
+type='PopularPosts' 
+version='1'
 ```
-### 
+### Translate1
 ```
-
+widget id='Translate1' 
+locked='false' 
+title='Translate' 
+type='Translate' 
+version='1'
 ```
-### 
+### Label3
 ```
-
+widget id='Label3' 
+locked='false' 
+mobile='yes' 
+title='Label' 
+type='Label' 
+version='1'
 ```
-### 
+### HTML1
 ```
-
+widget id='HTML1' 
+locked='false' 
+title='About' 
+type='HTML' 
+version='1'
 ```
-### 
+### ContactForm1
 ```
-
-```
-### 
-```
-
-```
-### 
-```
-
-```
-### 
-```
-
-```
-### 
-```
-
-```
-### 
-```
-
+widget id='ContactForm1' 
+locked='false' 
+mobile='yes' 
+title='Formulir Kontak' 
+type='ContactForm' 
+version='1'
 ```
